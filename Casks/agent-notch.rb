@@ -1,10 +1,10 @@
 cask "agent-notch" do
-  version "0.7.0"
-  sha256 "ae4034b646bc7e2b4fe83d79fb79699090be7f09330a748aa7248bf4a5a3c7c1"
+  version "0.8.0"
+  sha256 "9ff95ac1a37345ca7897a12fe590d11aed2e9aa3e431a413ab62f7374ad91cad"
 
   url "https://github.com/Forichok/Agent-Notch/releases/download/v#{version}/AgentNotch-#{version}.zip"
   name "Agent Notch"
-  desc "See and approve Claude Code and Codex agents from the MacBook notch"
+  desc "See and approve Claude Code, Codex and GLM agents from the MacBook notch"
   homepage "https://github.com/Forichok/Agent-Notch"
 
   livecheck do
@@ -43,7 +43,7 @@ cask "agent-notch" do
       ]
 
   caveats <<~EOS
-    A plain uninstall keeps the Claude Code and Codex hooks. To remove them too:
+    A plain uninstall keeps the Claude Code, Codex and ZCode hooks. To remove them too:
       brew uninstall --zap agent-notch
   EOS
 end
