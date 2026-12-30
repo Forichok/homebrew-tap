@@ -1,6 +1,6 @@
 cask "agent-notch" do
-  version "0.8.0"
-  sha256 "9ff95ac1a37345ca7897a12fe590d11aed2e9aa3e431a413ab62f7374ad91cad"
+  version "0.9.0"
+  sha256 "5337fdc69423ff8d1f42365053ce327a8696d3ecd9f8eef8a95c17dbc53b5fa4"
 
   url "https://github.com/Forichok/Agent-Notch/releases/download/v#{version}/AgentNotch-#{version}.zip"
   name "Agent Notch"
